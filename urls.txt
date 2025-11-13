@@ -1,0 +1,8 @@
+https://google.com
+https://github.com
+https://www.youtube.com
+https://facebook.com
+https://www.odoo.com
+http://thissitedoesnotexist.com  (เว็บที่ล่ม หรือ ไม่มีอยู่จริง)
+https://failing-example-site.com
+google.com (แบบไม่มี https://)
